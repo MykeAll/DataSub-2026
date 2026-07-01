@@ -1,0 +1,582 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Jost", serif;
+    /* background: url('image/computer-network-digital-illustration-51354257.webp') no-repeat center center/cover; */
+    /* background: url('image/wi-fi-speeds-school-networks.jpeg') no-repeat center center/cover; */
+    /* color: #333; */
+    min-height: 100vh;
+    /* line-height: 1.6; */
+}
+
+header {
+    background: url('image/computer-network-digital-illustration-51354257.webp') no-repeat center center/cover;
+    height: 100vh;
+    /* border-top: 2rem solid rgb(48, 41, 41); */
+}
+
+#service {
+    /* border-top: 3rem solid rgb(48, 41, 41); */
+    border-top: 3rem solid rgba(136, 122, 122, 0.962);
+    border-bottom: 2rem solid rgba(136, 122, 122, 0.962);
+    background: url('image/sub.jpg') no-repeat center center/cover;
+    /* background: url('image/computer-network-isolated-technology-background-connection-internet-d-render-global-communication-concept-conceptual-143792245.webp') no-repeat center center/cover; */
+    /* height: 100vh; */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+    color: white;
+    transition: all 0.9s ease-in-out;
+}
+
+#service:hover {
+    /* transform: rotate(360deg); */
+    font-size: 1.25rem;
+    /* text-align: right; */
+    margin-bottom: 2rem;
+    color: #fff;
+}
+
+#servicer {
+    margin: -9% -14%;
+    padding: 3rem;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#servicing {
+    border-top: .5rem solid wheat;
+    border-bottom: .5rem solid wheat;
+    border-left: 1rem solid #000;
+    border-right: 1rem solid #000;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    transition: all 0.7s ease-in;
+    padding: 5rem;
+    background-color: rgb(243, 14, 212);
+    /* position: sticky; */
+    /* justify-content: space-between; */
+    /* width: 100%; */
+}
+
+.server {
+    display: flex;
+    margin: 2rem 0;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 2rem;
+    /* max-width: 1600px; */
+}
+
+#servicing:hover {
+    border-top: 1.25rem solid white;
+    border-bottom: 1.25rem solid white;
+    border-left: 1.5rem solid #000;
+    border-right: 1.5rem solid #000;
+}
+
+#servicing h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    margin-bottom: 1.5rem;
+    transition: all 0.7s ease-in;
+}
+ #servicing p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    font-size: medium;
+    color: #fff;
+}
+
+#servicing:hover p {
+    font-size: large;
+    color: yellow;
+}
+
+#servicing:hover h3 {
+    font-size: medium;
+    color: yellow;
+    text-align: right;
+}
+
+#servicing:hover {
+    background-color: rgb(0, 0, 0);
+    color: yellow;
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.5);
+}
+
+#servicing:hover h3 {
+    font-size: xx-large;
+    color: yellow;
+}
+
+#servicing:hover p {
+    font-size: x-large;
+    color: yellow;
+}
+
+#
+
+.price {
+    border-bottom: 3rem solid rgb(122, 120, 120);
+    background: url('image/wi-fi-speeds-school-networks.jpeg') no-repeat center center/cover;
+    height: 100vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+href {
+    transition: all 3.7s ease-in;
+}
+
+.navbar-logo img {
+    border: 4px solid black;
+    border-radius: 20px;
+    border-bottom: solid red;
+    border-left: solid greenyellow;
+    border-top: solid green;
+    border-right: solid rgb(236, 236, 45);
+    width: 90px;
+    height: 90px;
+    /* padding: 5px; */
+    margin: 5px 5px 0 0;
+    box-shadow:  3px 4px 3px 2px rgba(0, 0, 0, 0.5);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 25%;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background: transparent;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    z-index: 1;
+    /* z-index: 999; */
+    /* height: 80px; */
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 2rem;
+    max-width: 1600px;
+} 
+.navbar-logo {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.navbar-container .navbar-menu {
+    display: flex;
+    text-align: center;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.navbar-container .navbar-menu li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 500;
+    padding: 3px 20px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    transition: all 0.7s ease;
+    white-space: nowrap;
+}
+
+.navbar-container .navbar-menu li a:hover {
+/* .navbar-container .navbar-menu li a:hover, .navbar-container .navbar-menu li a.active { */
+    color: #000;
+    background: rgba(255, 255, 0, 0.66);
+    /* color: #162538;
+    background: rgba(188, 212, 229, 0.8); */
+    border: 2px solid black;
+}
+
+.navbar-toggle {
+    display: none;
+    background: transparent;
+    padding: 10px;
+    /* border: navy; */
+    border: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+.welcome {
+    color: rgb(233, 241, 248);
+    background-color: rgba(17, 0, 255, 0.788);
+     box-shadow: 0 10px 20px rgb(0, 0, 0);
+     padding: 10px;
+}
+.trust {
+    color: yellow;
+}
+
+.line {
+    border-top: 3px solid white; border-bottom: 3px solid white; 
+    width: 250px; padding: 5px 10px; 
+    align-items: center; 
+    justify-content: center;
+}
+
+.anime {
+    font-family: Arial, Helvetica, sans-serif; 
+    padding: 5px; 
+    background-color: black; border-radius: 10px 10px 0 0; 
+    color: white; 
+    margin: 10px -5%;
+}
+
+.text1-anime {
+    color: grey;
+}
+
+.text2-anime {
+    color: white;
+}
+
+.text3-anime {
+    font-size: x-large; 
+    font-weight: 700; 
+    color: yellow;
+}
+
+#getStarted a {
+    border-radius: 0 10px; 
+    background-color: #fff;
+    padding: 7px;
+    text-decoration: none;
+    color: #000;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    font-size: larger;
+    opacity: 0.6;
+    transition: all 0.7s ease-in-out;
+    border: 3px solid #000;
+}
+
+#getStarted a:hover {
+    opacity: 1;
+    background-color: #000;
+    color: #fff;
+    font-size: x-large;
+    border: 3px solid #fff;
+}
+
+
+
+
+footer {
+    background-color: orangered;
+    color: aliceblue;
+    /* background-color: aqua; */
+    margin-bottom: 70%;
+    /* padding: 3% 5%; */
+    border-top: 1rem solid black;
+    border-bottom: 2rem solid black;
+}
+
+section {
+    padding: 7% 10%;
+}
+
+.footer h1 {
+    font-family: cursive;
+}
+
+.connect {
+    display: flex;
+    /* align-items: center; */
+    margin: 2rem 0;
+    /* margin-left: -5%; */
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 2rem;
+    max-width: 1600px;
+}
+
+#conTact {
+    justify-content: space-between;
+}
+
+#conTact h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    margin-bottom: 1.5rem;
+}
+
+/* .talk {
+    gap: 1.7rem important;
+} */
+
+.talking {
+    /* display: block; */
+    margin: 10px 0;
+}
+
+.talking a {
+    text-decoration: none;
+    transition: all 0.7s ease-in;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 550;
+    /* font-size: medium; */
+    font-style: italic;
+    color: #fff;
+}
+
+.talking a:hover {
+    transform: rotateX('90deg');
+    font-weight: 700;
+    /* text-decoration: underline; */
+    border-bottom: 3px solid black;
+    /* transition: all 0.7s ease-in; */
+    /* font-weight: 700; */
+    color: #000;
+}
+
+#conTact form {
+    /* display: block; */
+    flex-direction: column;
+}
+
+.love {
+    padding-top: 10px;
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    width: 100%;
+    font-weight: 900;
+}
+
+.message #name, #email, #tel, textarea, .submit {
+    padding: 10px;
+    border: none;
+    margin: 5px 0;
+    /* color: #fff; */
+    background-color: #fff;
+    opacity: 0.6;
+    width: 300px;
+    font-size: medium;
+}
+
+.message #name:hover, #email:hover, #tel:hover, textarea:hover {
+    opacity: 0.83;
+}
+/* .message #name:hover {
+    opacity: 0.82;
+} */
+
+textarea {
+    height: 100px;
+    font-size: x-large;
+    font-weight: 300;
+}
+
+.submit {
+    width: 100px;
+    font-weight: 700;
+    font-size: medium;
+    cursor: pointer;
+    transition: all 0.7s ease;
+    /* color: whitesmoke; */
+    color: orangered;
+}
+
+.submit:hover {
+    background-color: orangered;
+    /* transition: all 0.7s ease-in; */
+    /* font-weight: 800; */
+    width: 120px;
+    height: 45px;
+    color: #fff;
+    border-radius: 10px;
+    border: 2px solid white;
+    opacity: 1;
+}
+
+.message {
+    /* display: block; */
+    flex-direction: column;
+    /* flex-direction: column; */
+        /* align-items: flex-start; */
+        /* gap: 1.7rem; */
+        gap: 1.7rem important;
+        /* position: relative; */
+        /* height: 100vh; */
+        width: 200px;
+        top: 0;
+        right: 0;
+        /* opacity: 0.8; */
+        /* color: #fff; */
+}
+
+.socialMedia {
+    flex-direction: column;
+    /* flex-direction: column; */
+        /* align-items: flex-start; */
+        /* gap: 1.7rem; */
+        gap: 1.7rem important;
+        /* position: relative; */
+        /* height: 100vh; */
+        width: 300px;
+        top: 0;
+        right: 0;
+}
+
+.socialMedia a {
+    text-decoration: none;
+    transition: all 0.7s ease-in;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 550;
+    /* font-size: medium; */
+    font-style: italic;
+    color: #fff;
+    display: flex;
+    margin: 10px;
+}
+
+.socialMedia a p {
+    padding: 5px;
+}
+
+.socialMedia a p:hover {
+    transform: rotateX('90deg');
+    font-weight: 700;
+    /* text-decoration: underline; */
+    border-bottom: 3px solid black;
+    /* transition: all 0.7s ease-in; */
+    /* font-weight: 700; */
+    color: #000;
+}
+
+
+/* Responsive Style */
+@media (max-width: 880px) {
+    .navbar {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+
+    .navbar-container .navbar-menu {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        /* gap: 1.7rem; */
+        gap: 1.7rem important;
+        position: absolute;
+        height: 100vh;
+        width: 200px;
+        top: 0;
+        right: 0;
+        padding: 5rem 1.5rem;
+        box-shadow: 0 10px 10px rgba(0, 0, 0, 0.5);
+        -webkit-backdrop-filter: blur(65px);
+        backdrop-filter: blur(25px);
+    }
+
+    .navbar-toggle {
+        display: block;
+        z-index: 1;
+    }
+    
+    .navbar-container .navbar-menu.active {
+        display: flex;
+    }
+
+    .navbar-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .navbar-toggle.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .navbar-toggle.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    #service {
+        /* border-top: 3rem solid rgb(48, 41, 41); */
+        border-top: 3rem solid rgba(136, 122, 122, 0.962);
+        border-bottom: 2rem solid rgba(136, 122, 122, 0.962);
+        background: url('image/computer-network-isolated-technology-background-connection-internet-d-render-global-communication-concept-conceptual-143792245.webp') no-repeat center center/cover;
+        /* height: 100vh; */
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+        color: white;
+    }
+    
+    .server {
+        display: block;
+        /* display: none; */
+        /* flex-direction: column; */
+        /* align-items: flex-start; */
+        /* gap: 1.7rem; */
+        gap: 1.7rem important;
+        /* position: absolute; */
+        /* height: 100vh; */
+        /* width: 200px; */
+        /* top: 0;
+        right: 0; */
+        /* margin: 5rem 1.5rem; */
+    }
+    #servicing {
+        /* gap: 1.7rem; */
+        margin: 3rem 1.5rem;
+        align-items: center;
+        justify-content: center;
+    }
+    #service {
+        border-top: 2rem solid rgba(136, 122, 122, 0.562);
+    }
+    .connect {
+        flex-direction: column;
+        margin: 2rem 0;
+    }
+    #conTact {
+        margin: 1.5rem 0;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .navbar-container {
+        padding: 0 1rem;
+    }
+    .connect {
+        padding: 0 1rem;
+    }
+
+    .navbar-logo {
+        font-size: 1.7rem;
+    }
+
+    .navbar-container .navbar-menu li a {
+        font-size: 1.2rem;
+        padding: 3px 15px;
+    }
+
+    #conTact h3 {
+        font-size: 1.2rem;
+        padding: 3px 15px;
+    }
+}
