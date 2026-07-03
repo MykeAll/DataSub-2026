@@ -7,6 +7,9 @@
 }
 
 body {
+  width: 98.85%;
+  /* padding-right: -1.5%; */
+  background-color: #000;
   font-family: "Jost", serif;
   /* background: url('image/computer-network-digital-illustration-51354257.webp') no-repeat center center/cover; */
   /* background: url('image/wi-fi-speeds-school-networks.jpeg') no-repeat center center/cover; */
@@ -26,7 +29,11 @@ header {
   /* border-top: 3rem solid rgb(48, 41, 41); */
   border-top: 3rem solid rgba(136, 122, 122, 0.962);
   border-bottom: 2rem solid rgba(136, 122, 122, 0.962);
-  background: url("image/sub.jpg") no-repeat center center/cover;
+  /* background: url("image/sub.jpg") no-repeat center center/cover; */
+
+  background: url("image/wi-fi-speeds-school-networks.jpeg") no-repeat center
+    center/cover;
+
   /* background: url('image/computer-network-isolated-technology-background-connection-internet-d-render-global-communication-concept-conceptual-143792245.webp') no-repeat center center/cover; */
   /* height: 100vh; */
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
@@ -154,11 +161,17 @@ header {
   color: yellow;
 }
 
-.price {
+#price {
+  color: #fff;
+  padding: 20px 10px;
   border-bottom: 3rem solid rgb(122, 120, 120);
-  background: url("image/wi-fi-speeds-school-networks.jpeg") no-repeat center
-    center/cover;
-  height: 100vh;
+  /* background: url("image/sub.jpg") no-repeat center center/cover; */
+  
+  background: url("image/computer-network-isolated-technology-background-connection-internet-d-render-global-communication-concept-conceptual-143792245.webp")
+      no-repeat center center/cover;
+  /* background: url("image/wi-fi-speeds-school-networks.jpeg") no-repeat center */
+    /* center/cover; */
+  /* height: 100vh; */
   font-family:
     system-ui,
     -apple-system,
@@ -173,9 +186,161 @@ header {
     sans-serif;
 }
 
+.network {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  /* padding: 0 2rem; */
+  /* max-width: 1600px; */
+  /* background: transparent; */
+  /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); */
+}
+
+.network table th {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 700;
+  font-size: larger;
+  color: #fff;
+  margin: 0 1rem;
+  padding-bottom: 10px;
+  /* margin-bottom: 1.5rem; */
+  transition: all 0.7s ease-in;
+} 
+
+.net .mtn img {
+  height: 30%;
+  width: 80%;
+  /* margin: 10px; */
+  /* padding: 5px; */
+  /* border-radius: 100%; */
+}
+
+.qty {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 700;
+  font-size: larger;
+  color: #fff;
+  /* margin: 0 1rem; */
+  padding-bottom: 10px;
+  /* margin-bottom: 1.5rem; */
+  transition: all 0.7s ease-in;
+}
+
+td {
+  display: flex;
+  /* float: left; */
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  /* font-weight: 600; */
+  /* font-size: large; */
+  color: #fff;
+  padding: 0 1rem;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  /* border-bottom: 3px dotted rgb(243, 14, 212); */
+}
+
+tr {
+  display: flex;
+  /* float: left; */
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  /* font-weight: 600; */
+  /* font-size: large; */
+  color: #fff;
+  padding: 0 1rem;
+  align-items: center;
+  justify-content: center;
+  /* border-bottom: 3px dotted rgb(243, 14, 212); */
+}
+
+.mtn:hover {
+  transform: rotateY(700deg);
+  transform: rotateX(360deg);
+  /* font-weight: 700; */
+  /* text-decoration: underline; */
+  border-bottom: 3px solid black;
+  /* transition: all 0.7s ease-in; */
+  /* font-weight: 700; */
+  color: #000;
+  border: 3px solid yellow;
+  box-shadow: 7px 7px 3px 2px rgba(0, 0, 0, 0.5);
+  /* box-shadow: 0 10px 20px rgb(0, 0, 0); */
+  /* border-radius: 100%; */
+}
+
+.mtn {
+  border: 3px solid #fff;
+  transition: all 2.7s ease;
+  height: 100%;
+  border-radius: 100%;
+  width: 40%;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  margin: 10px;
+  /* background: url("image/MTN-Group-Thumbnail.webp") no-repeat center center/cover; */
+  /* color: yellow; */
+  /* background-image: url("image/MTN-Group-Thumbnail.webp"); */
+  gap: 1.7rem important;
+  /* margin-bottom: 2.5rem; */
+}
+
+.mtn.one {
+  background: url("image/MTN-Group-Thumbnail.webp");
+}
+
+.mtn.two {
+  background: url("image/airtel1-7bfb8866-bc64-4c40-8dba-c83c55fea29f.jpg");
+}
+
+.mtn.three {
+  background: url("image/Globacom.jpg");
+}
+
+.mtn.four {
+  background: url("image/9mobile-press-A3-Girl.jpg");
+  /* background: url("image/9mobile-press-A3-Girl.jpg") no-repeat center center/cover; */
+}
+
+.btn {
+  align-items: center;
+  justify-content: center;
+  margin: 30px;
+  border-radius: 10px;
+  background-color: #fff;
+  padding: 7px;
+  text-decoration: none;
+  color: #000;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 800;
+  font-size: larger;
+  opacity: 0.75;
+  transition: all 0.7s ease-in-out;
+  border: 2px solid #000;
+}
+
+.btn:hover {
+  color: #fff;
+  opacity: 1;
+  background-color: #000;
+  color: #fff;
+  font-size: x-large;
+  border: 2px solid #fff;
+}
+
+.btn a {
+  text-decoration: none;
+  color: #000;
+}
+
+.btn a:hover {
+  color: #fff;
+}
+
 #about {
-  background: url("image/computer-network-digital-illustration-51354257.webp")
-    no-repeat center center/cover;
+  /* background: url("image/computer-network-digital-illustration-51354257.webp") no-repeat center center/cover; */
+  background: url("image/sub.jpg") no-repeat center center/cover;
   /* height: 100vh; */
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   color: white;
@@ -627,9 +792,74 @@ textarea {
   color: #19cae2;
 }
 
+.net {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* width: 100%; */
+  /* padding: 0 2rem; */
+  /* max-width: 1600px; */
+  /* background: transparent; */
+  /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); */
+  /* margin: 5px; */
+}
+
+.network img {
+  /* display: flex; */
+  /* flex-direction: column; */
+  /* align-items: flex-start; */
+  /* gap: 1.7rem; */
+  /* gap: 1.7rem important; */
+  /* position: relative; */
+  /* height: 100vh; */
+  width: 80%;
+  height: 60vh;
+  margin: 0 2rem;
+}
+
 
 /* Responsive Style */
 @media (max-width: 880px) {
+  .network {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* flex-direction: column; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* width: 100%; */
+    /* height: 70vh; */
+  }
+  .mtn {
+    /* margin: 10px 0; */
+    /* height: 50vh; */
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+    /* padding: 7%; */
+  }
+  table {
+    /* padding: 5px 0; */
+    /* margin: 5px 0; */
+    /* top: 0; */
+    /* right: 0; */
+  }
+  .net {
+    /* display: block;  */
+    /* grid-template-columns: repeat(2, 1fr); */
+    /* flex-direction: column;
+    align-items: center;
+    justify-content: center; */
+    width: 100%;
+    /* height: 70vh; */
+  }
+  .network img {
+    position: relative;
+    width: 50%;
+    height: 50%;
+  }
+  .navbar-container {
+    padding: 0 1rem;
+  }
   .navbar {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
